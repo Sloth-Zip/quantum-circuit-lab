@@ -237,7 +237,8 @@
     var lab = [["|0>", 0, 0, 1.28], ["|1>", 0, 0, -1.28], ["x", 1.22, 0, 0], ["y", 0, 1.22, 0]];
     lab.forEach(function (l) { var e = P(l[1], l[2], l[3]); g.fillText(l[0], e[0], e[1]); });
     var tip = P(b.x, b.y, b.z), len = Math.hypot(b.x, b.y, b.z);
-    g.strokeStyle = len > 0.99 ? "#2997ff" : "#bf5af2"; g.lineWidth = 3; g.lineCap = "round";
+    const css = getComputedStyle(document.documentElement);
+    g.strokeStyle = css.getPropertyValue(len > 0.99 ? "--blue-hi" : "--violet").trim(); g.lineWidth = 3; g.lineCap = "round";
     g.beginPath(); g.moveTo(cx, cy); g.lineTo(tip[0], tip[1]); g.stroke();
     g.fillStyle = g.strokeStyle; g.beginPath(); g.arc(tip[0], tip[1], 5, 0, 6.2832); g.fill();
   }

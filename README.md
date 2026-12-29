@@ -1,5 +1,7 @@
 # Quantum Circuit Lab
 
+![tests](https://github.com/Sloth-Zip/quantum-circuit-lab/actions/workflows/tests.yml/badge.svg)
+
 Build quantum circuits by clicking gates onto wires and watch the result update live.
 
 **[Open the live demo](https://sloth-zip.github.io/quantum-circuit-lab/)**
@@ -30,3 +32,7 @@ Checks include normalisation of every example, Grover search finding the marked 
 | `sim.js` | Simulator: gates, state vector, Bloch vectors, sampling, example circuits |
 | `app.js` | Interface and sharing links |
 | `tests.js` | Simulator tests |
+
+## Themes
+
+Midnight or deep emerald, from the dots at the top of the page. Tap empty space for a splash.
